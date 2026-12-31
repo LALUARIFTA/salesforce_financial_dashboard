@@ -2,7 +2,9 @@
 
 Interactive, data-driven financial workspace UI — invoices, estimates, payments, recurring plans, and checkout links in one dashboard. Pure HTML/CSS/JS, zero build step, zero framework.
 
-![Dashboard preview](assets/preview.png)
+**[Open the live demo](https://laluarifta.github.io/salesforce_financial_dashboard/)** — switch from **Invoices** to **Payments** to explore the sample transactions.
+
+[![Dashboard preview](assets/preview.png)](https://laluarifta.github.io/salesforce_financial_dashboard/)
 
 ## Features
 
