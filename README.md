@@ -1,6 +1,6 @@
 # Salesforce Financial Dashboard Template
 
-Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA)
+Dibuat oleh [Lalu Arif Trasna Ashari](https://github.com/LALUARIFTA) · [Portofolio](https://porto.laluarif.site/)
 
 Interactive, data-driven financial workspace UI — invoices, estimates, payments, recurring plans, and checkout links in one dashboard. Pure HTML/CSS/JS, zero build step, zero framework.
 
